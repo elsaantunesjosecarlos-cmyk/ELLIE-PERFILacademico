@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 500;
+        }
+
+        body {
+           background-color: #03045e;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+
+        header {
+            color: white;
+            padding: 20px;
+            text-align: center; 
+            background-image: url(unnamed\ \(3\).jpg);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+        }
+
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .intro {
+            margin-bottom: 2rem;
+            line-height: 1.6;
+            font-size: 1.1rem;
+        }
+        .box {
+            flex: 1;
+            padding: 40px;
+            width: 500px;
+            background-color: white;
+            border-radius: 20px;
+            margin: 40px;
+            color: black;
+            font-weight: 400;
+            text-align: center;
+            line-height: 1.5;
+            text-align: left;
+            font-weight: 100;
+            font-size: larger;
+         box-shadow: 0 4px 6px rgba(250, 248, 248, 0.975);
+        }
+        .box h2{
+            text-align: center;
+        }
+        .box p{
+            font-weight: 500;
+        }
+
+        .profile-circle {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background-color: #ddd;
+            background-image: url('Minha\ imagem.jpg');
+            background-size: cover;
+            background-position: center;
+            border: #03045e;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+
+        .btn-voltar {
+            padding: 12px;
+            max-width: 8px;
+            background-color: transparent;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            border: #03045e solid;
+            font-weight: bold;
+            text-align: center;
+            margin-left: 200px;
+        }
+        .btn-voltar a{
+            list-style: none;
+            text-decoration: none;
+            color: white;
+        }
+
+        .btn-voltar:hover {
+            background-color:#7577c6 ;
+        }
+
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 1.4rem;
+            }
+
+            .profile-circle {
+                width: 150px;
+                height: 150px;
+            }
+
+            .intro {
+                font-size: 1rem;
+            }
+        }
+    </style>
+    <title>portifolio</title>
+</head>
+
+<body>
+    <header>
+        <h1>ELSA ANTUNES JOSE CARLOS</h1>
+    </header>
+
+    <main>
+        <div class="intro">
+            <p>Olá! Seja bem-vindo ao meu espaço virtual.
+                Aqui voce enconta a pessoa certa, capacitada para seus servicos! 
+            </p>
+        </div>
+
+        <div class="profile-circle"></div>
+        <div class="box">
+
+            <h2>Dados Proprios</h2>
+
+            <p class="texto ">Elsa Antunes Jose Carlos, de 20 anos de idade, nascida aos 15/11/2005; <br>
+                De nacionalidade mocambicana. <br>
+                Natural de Nacala-Porto, residente do bairro Mathapue. <br>
+                Filha de Antunes Carlos e de Sifa Alberto.
+            </p>
+        </div>
+
+        <div class="box">
+
+            <h2>Perfil Profissional</h2>
+
+            <p class="texto">Aos 4 anos de idade aderiu ao ensino pre-escolar, onde prosseguiu e concluiu com sucesso o seu
+                ensino medio. <br>
+                Formada em nocoes basicas de informatica, dotada de conhecimentos sobre Higiene e Seguranca no
+                Trabalho (HST); <br>
+                Trabalhou como reporter e apresentadora de Televisao por 2 anos; <br>
+                Aos 18 anos de Idade ingressou ao ISS onde definiu sua carreira profissional ao se tornar
+                Enfermeira de Saude Materno Infantil, onde tomou como melhor estudante da mesma turma. <br>
+                Actualmente esta a se formar na area de criacao de WEB-SITES e Programacao como sendo a forma
+                mais facil de solucionar problemas da sua comunidae por meio de tecnologias de informacao;</p>
+        </div>
+
+        <div class="box">
+
+            <h2>Servicos</h2>
+
+            <ul>
+                <li>
+                    Pronta para prestar servicos de saude ao domicilio;</li>
+                <li>
+                    Capacitada em habilidades comunicativcas, para discursos publicos;
+                </li>
+                <li>
+                    Pronta a criar sites de aprendizagem em saude na comunidade;
+                </li>
+
+                <li>
+                    Capacitada a trabalhar em qualquer canto do pais;
+                </li>
+            </ul>
+        </div>
+        <div class="box">
+
+            <h2>Idiomas</h2>
+
+            <ul>
+                <li>
+                    Portugues: falado e escrito fluentemente;
+                </li>
+                <li>
+                    Ingles: Falado e escrito de forma intermediaria;
+                </li>
+                <li>
+                    Emakua: Lingua local;
+                </li>
+            </ul>
+        </div>
+        </div>
+        </div>
+    </main>
+
+    </div>
+
+    </div>
+
+    <button class="btn-voltar"><a href="index.html">Voltar</a></button>
+    </main>
+
+    <footer>
+        <p><strong>E-mail:</strong>elsaantunesjosecarlos@gmail.com</p>
+        <p><strong>Contato:</strong>873190809</p>
+        
+        <p>&copy; FREELANCER QUALIFICADA- contacte</p>
+    </footer>
+
+</body>
+
+</html>
